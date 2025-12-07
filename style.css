@@ -1,0 +1,107 @@
+/* Spotify-inspired Dark Mode Colors */
+:root {
+    --bg-dark: #121212;         /* Deep black/gray background */
+    --card-dark: rgba(24, 24, 24, 0.7); /* Slightly lighter card background with transparency */
+    --text-light: #ffffff;      /* White text */
+    --text-secondary: #b3b3b3;  /* Lighter gray text */
+    --accent-green: #1DB954;    /* Spotify Green */
+    --border-color: rgba(255, 255, 255, 0.1); /* Subtle white border */
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #191414, #000000); /* Dark, subtle gradient background */
+    margin: 0;
+    color: var(--text-light);
+}
+
+.calculator-container {
+    background: var(--card-dark);
+    /* THE GLASS EFFECT */
+    backdrop-filter: blur(10px); /* Blurs content behind the container */
+    -webkit-backdrop-filter: blur(10px); /* For Safari support */
+    /* ROUNDED CORNERS and SHADOW */
+    padding: 40px;
+    border-radius: 20px; /* Highly rounded corners */
+    border: 1px solid var(--border-color); /* Subtle border */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); /* Soft shadow */
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+}
+
+h1 {
+    color: var(--text-light);
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    font-weight: 500;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: 400;
+    color: var(--text-secondary);
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 10px; /* Rounded input fields */
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent input */
+    color: var(--text-light);
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+button {
+    background: var(--accent-green); /* Spotify Green */
+    color: var(--bg-dark); /* Dark text on green button */
+    padding: 15px 20px;
+    border: none;
+    border-radius: 25px; /* Highly rounded, pill-shaped button */
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.1s;
+}
+
+button:hover {
+    background-color: #1ed760; /* Lighter green on hover */
+    transform: translateY(-1px);
+}
+
+#result {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.2); /* Darker transparent background for result */
+    border-radius: 15px;
+    text-align: left;
+}
+
+.result-label {
+    color: var(--text-secondary);
+    display: block;
+    margin-bottom: 5px;
+}
+
+#payAmount {
+    font-weight: bold;
+    color: var(--accent-green);
+    font-size: 1.4em;
+}

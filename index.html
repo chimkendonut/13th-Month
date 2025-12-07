@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13th Month Pay Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>13th Month Pay Calculator</h1>
+
+        <label for="basicSalary">Monthly Basic Salary (PHP):</label>
+        <input type="number" id="basicSalary" placeholder="e.g., 20000" min="0" required>
+
+        <label for="monthsWorked">Total Months Worked in the Year:</label>
+        <input type="number" id="monthsWorked" placeholder="1 to 12" min="1" max="12" required>
+
+        <button onclick="calculateThirteenthMonthPay()">Calculate</button>
+
+        <div id="result">
+            <span class="result-label">Your estimated 13th Month Pay is:</span> 
+            <span id="payAmount">PHP 0.00</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
